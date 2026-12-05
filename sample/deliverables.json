@@ -1,0 +1,368 @@
+{
+ "schema": 1,
+ "generated": "2026-12-05",
+ "currency": "USD",
+ "categoryColors": {
+  "Client work": "#0071E3",
+  "Talks": "#E8833A",
+  "Side projects": "#1F9E7A",
+  "Personal": "#5E3DB3"
+ },
+ "products": [
+  {
+   "id": "W-01",
+   "title": "Onboarding guide website",
+   "fullTitle": "Interactive onboarding guide for new team members",
+   "category": "Client work",
+   "type": "Website",
+   "status": "Completed",
+   "finalDate": "2026-11-27",
+   "zip": "Client work/Onboarding guide website.zip",
+   "sizeMB": 42.1,
+   "files": 14,
+   "links": [
+    {
+     "title": "Live page",
+     "url": "https://example.com/"
+    }
+   ],
+   "chats": [
+    {
+     "title": "Onboarding guide website",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-02",
+   "title": "Quarterly review deck",
+   "fullTitle": "Quarterly business review presentation, 32 slides",
+   "category": "Client work",
+   "type": "Deck",
+   "status": "Completed",
+   "finalDate": "2026-11-24",
+   "zip": "Client work/Quarterly review deck.zip",
+   "sizeMB": 18.4,
+   "files": 6,
+   "links": [],
+   "chats": [
+    {
+     "title": "Quarterly review deck",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-03",
+   "title": "Data platform strategy",
+   "fullTitle": "Strategy document for a shared data platform",
+   "category": "Client work",
+   "type": "Document",
+   "status": "Completed",
+   "finalDate": "2026-11-18",
+   "zip": "Client work/Data platform strategy.zip",
+   "sizeMB": 3.2,
+   "files": 4,
+   "links": [],
+   "chats": [
+    {
+     "title": "Data platform strategy",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": [
+    "Source spreadsheet still only in the chat"
+   ]
+  },
+  {
+   "id": "W-04",
+   "title": "Vendor comparison",
+   "fullTitle": "Scored comparison of three project-management tools",
+   "category": "Client work",
+   "type": "Excel",
+   "status": "Completed",
+   "finalDate": "2026-11-12",
+   "zip": "Client work/Vendor comparison.zip",
+   "sizeMB": 0.6,
+   "files": 3,
+   "links": [],
+   "chats": [
+    {
+     "title": "Vendor comparison",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-05",
+   "title": "Budget dashboard",
+   "fullTitle": "Power BI dashboard of project budgets",
+   "category": "Client work",
+   "type": "Design",
+   "status": "Ongoing",
+   "finalDate": "2026-12-02",
+   "zip": "Client work/Budget dashboard.zip",
+   "sizeMB": 5.5,
+   "files": 5,
+   "links": [],
+   "chats": [
+    {
+     "title": "Budget dashboard",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-06",
+   "title": "AI for designers talk",
+   "fullTitle": "45-minute talk on AI tools for design teams",
+   "category": "Talks",
+   "type": "Deck",
+   "status": "Completed",
+   "finalDate": "2026-11-08",
+   "zip": "Talks/AI for designers talk.zip",
+   "sizeMB": 64.0,
+   "files": 22,
+   "links": [],
+   "chats": [
+    {
+     "title": "AI for designers talk",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-07",
+   "title": "Meetup lightning talk",
+   "fullTitle": "Five-minute lightning talk on automation",
+   "category": "Talks",
+   "type": "Web page",
+   "status": "Completed",
+   "finalDate": "2026-10-21",
+   "zip": "Talks/Meetup lightning talk.zip",
+   "sizeMB": 0.2,
+   "files": 2,
+   "links": [
+    {
+     "title": "Live page",
+     "url": "https://example.com/"
+    }
+   ],
+   "chats": [
+    {
+     "title": "Meetup lightning talk",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-08",
+   "title": "Layout generator scripts",
+   "fullTitle": "Python scripts that generate site layouts",
+   "category": "Side projects",
+   "type": "Code",
+   "status": "Ongoing",
+   "finalDate": "2026-11-30",
+   "zip": "Side projects/Layout generator scripts.zip",
+   "sizeMB": 12.3,
+   "files": 18,
+   "links": [],
+   "chats": [
+    {
+     "title": "Layout generator scripts",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": [
+    "Source spreadsheet still only in the chat"
+   ]
+  },
+  {
+   "id": "W-09",
+   "title": "Disk cleaner app",
+   "fullTitle": "Small macOS utility that clears caches",
+   "category": "Side projects",
+   "type": "Code",
+   "status": "Completed",
+   "finalDate": "2026-10-30",
+   "zip": "Side projects/Disk cleaner app.zip",
+   "sizeMB": 0.7,
+   "files": 9,
+   "links": [],
+   "chats": [
+    {
+     "title": "Disk cleaner app",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-10",
+   "title": "Home server setup",
+   "fullTitle": "Notes and launch scripts for a local AI server",
+   "category": "Side projects",
+   "type": "Code",
+   "status": "Completed",
+   "finalDate": "2026-10-12",
+   "zip": "Side projects/Home server setup.zip",
+   "sizeMB": 0.1,
+   "files": 7,
+   "links": [],
+   "chats": [
+    {
+     "title": "Home server setup",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-11",
+   "title": "CV refresh",
+   "fullTitle": "Updated CV and cover letter template",
+   "category": "Personal",
+   "type": "Document",
+   "status": "Completed",
+   "finalDate": "2026-10-05",
+   "zip": "Personal/CV refresh.zip",
+   "sizeMB": 0.4,
+   "files": 3,
+   "links": [],
+   "chats": [
+    {
+     "title": "CV refresh",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-12",
+   "title": "Trip film",
+   "fullTitle": "Edited travel video timeline",
+   "category": "Personal",
+   "type": "Video",
+   "status": "Completed",
+   "finalDate": "2026-09-20",
+   "zip": "Personal/Trip film.zip",
+   "sizeMB": 28.9,
+   "files": 3,
+   "links": [],
+   "chats": [
+    {
+     "title": "Trip film",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-13",
+   "title": "Tax summary",
+   "fullTitle": "Summary of last year's tax filing",
+   "category": "Personal",
+   "type": "Web page",
+   "status": "Completed",
+   "finalDate": "2026-09-12",
+   "zip": "Personal/Tax summary.zip",
+   "sizeMB": 0.9,
+   "files": 4,
+   "links": [
+    {
+     "title": "Live page",
+     "url": "https://example.com/"
+    }
+   ],
+   "chats": [
+    {
+     "title": "Tax summary",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  },
+  {
+   "id": "W-14",
+   "title": "Team handbook",
+   "fullTitle": "Handbook for a new analytics team",
+   "category": "Client work",
+   "type": "Document",
+   "status": "Completed",
+   "finalDate": "2026-09-28",
+   "zip": "Client work/Team handbook.zip",
+   "sizeMB": 1.8,
+   "files": 3,
+   "links": [],
+   "chats": [
+    {
+     "title": "Team handbook",
+     "url": "https://claude.ai/new"
+    }
+   ],
+   "notes": "Sample entry. Replace sample/deliverables.json with your own archive.",
+   "missing": []
+  }
+ ],
+ "toAdd": [
+  {
+   "id": "TA-sample0",
+   "category": "Client work",
+   "item": "Project tracker",
+   "type": "Excel",
+   "date": "2026-11-26",
+   "chatTitle": "Project tracker",
+   "chatUrl": "https://claude.ai/new",
+   "needsFolder": false
+  },
+  {
+   "id": "TA-sample1",
+   "category": "Client work",
+   "item": "Kick-off slides",
+   "type": "PowerPoint",
+   "date": "2026-11-19",
+   "chatTitle": "Kick-off slides",
+   "chatUrl": "https://claude.ai/new",
+   "needsFolder": false
+  },
+  {
+   "id": "TA-sample2",
+   "category": "Talks",
+   "item": "Speaker notes",
+   "type": "Word",
+   "date": "2026-11-07",
+   "chatTitle": "Speaker notes",
+   "chatUrl": "https://claude.ai/new",
+   "needsFolder": false
+  },
+  {
+   "id": "TA-sample3",
+   "category": "Side projects",
+   "item": "Layout script folder",
+   "type": "Folder",
+   "date": "2026-11-29",
+   "chatTitle": "Layout script folder",
+   "chatUrl": "https://claude.ai/new",
+   "needsFolder": true
+  }
+ ]
+}
